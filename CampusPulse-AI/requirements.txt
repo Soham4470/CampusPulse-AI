@@ -1,0 +1,11 @@
+streamlit>=1.35.0
+google-genai>=3.0.0
+PyMuPDF>=1.24.0
+numpy>=1.26.0
+python-dotenv>=1.0.0
+# Optional OCR support — requires Tesseract binary to be installed separately.
+# See README.md for Tesseract installation instructions.
+# Install these to enable scanned PDF reading:
+#   pip install pytesseract pillow
+# pytesseract>=0.3.10
+# Pillow is already installed as a Streamlit dependency
